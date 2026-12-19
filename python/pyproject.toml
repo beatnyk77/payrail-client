@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "payrail-client"
+version = "0.1.0"
+description = "Thin client for the PayRail payment rail validation API: IFSC, IBAN, BIC, ABA routing and UK sort code validation, with the rails that can carry the payment."
+readme = { text = "Thin client for the PayRail payment rail validation API. Standard library only: validate(ifsc=\"HDFC0000001\", currency=\"INR\") returns the verdict with rail reachability.", content-type = "text/markdown" }
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["payrail", "ifsc", "iban", "bic", "aba", "sort-code", "payments", "validation", "mcp"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial",
+    "Intended Audience :: Developers",
+]
+
+[project.urls]
+Homepage = "https://payrail.foundersoffice.co/"
+Repository = "https://github.com/beatnyk77/payrail-client"
+
+[tool.setuptools]
+packages = ["payrail_client"]
