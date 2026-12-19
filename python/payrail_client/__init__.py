@@ -17,7 +17,7 @@ import urllib.request
 from typing import Any, Mapping, Optional
 
 __all__ = ["PayRail", "PayRailError", "DEFAULT_BASE_URL"]
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 DEFAULT_BASE_URL = "https://payrail.foundersoffice.co"
 
