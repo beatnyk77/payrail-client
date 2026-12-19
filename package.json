@@ -1,6 +1,6 @@
 {
   "name": "@foundersoffice/payrail",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Thin client for the PayRail payment rail validation API: IFSC, IBAN, BIC, ABA routing and UK sort code validation, with the rails that can carry the payment and the source behind every flag.",
   "type": "module",
   "main": "./src/index.js",
