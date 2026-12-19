@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "payrail": {
+      "type": "http",
+      "url": "https://payrail.foundersoffice.co/mcp"
+    }
+  }
+}
